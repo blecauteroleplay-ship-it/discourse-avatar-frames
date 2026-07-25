@@ -4,5 +4,5 @@ en:
       title: "Avatar Frame"
       none: "No Frame"
       requires_level: "🔒 Requires Level %{level}"
-      requires_group: "🔒 Requires VIP/Group"
+      requires_group: "🔒 Requires %{group}"
       instructions: "Select an animated frame for your avatar. Special frames require a higher Trust Level or VIP status."
