@@ -4,5 +4,5 @@ de:
       title: "Avatar Rahmen"
       none: "Kein Rahmen"
       requires_level: "🔒 Benötigt Level %{level}"
-      requires_group: "🔒 Benötigt VIP/Gruppe"
+      requires_group: "🔒 Benötigt %{group}"
       instructions: "Wähle einen animierten Rahmen für deinen Avatar aus. Besondere Rahmen erfordern ein höheres Trust Level oder VIP-Status."

@@ -46,7 +46,7 @@ export default class AvatarFramePreferences extends Component {
           
           if (!hasGroup) {
             isLocked = true;
-            lockedHint = I18n.t("avatar_frames.requires_group");
+            lockedHint = I18n.t("avatar_frames.requires_group", { group: requiredGroup });
           }
         }
         
